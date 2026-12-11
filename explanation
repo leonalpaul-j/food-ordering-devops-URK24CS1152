@@ -1,0 +1,8 @@
+Explanation of Each Stage
+1. Source Code: Developers write the application code and make the required changes.
+2. Git / GitHub: Git is used to track code changes, while GitHub stores and manages the source code in a remote repository.
+3. CI – Continuous Integration: Code changes from developers are frequently integrated into a shared repository. The changes can be automatically built and tested.
+4. Build & Test: The application is built, and tests are performed to identify errors or problems.
+5. Package: The application and its required files are prepared together as a package for release.
+6. CD – Release: The validated application is prepared for deployment to the production environment.
+7. Production: The application is deployed and made available for users.
